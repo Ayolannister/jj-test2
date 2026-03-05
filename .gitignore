@@ -3,3 +3,6 @@ terraform.tfstate
 terraform.tfstate.backup
 *.tfstate
 *.tfstate.*
+.terraformrc
+
+.terraform\providers\registry.terraform.io_hashicorp_aws
