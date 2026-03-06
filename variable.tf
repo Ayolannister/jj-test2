@@ -1,7 +1,7 @@
 variable "location" {
   description = "Azure region"
   type        = string
-  default     = "East US"
+  default     = "eastus"
 }
 
 variable "resource_group_name" {
@@ -34,4 +34,5 @@ variable "admin_password" {
   type        = string
   default     = "Password1234!"
   sensitive   = true
+
 }
