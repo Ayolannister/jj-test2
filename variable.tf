@@ -1,5 +1,5 @@
-<<<<<<< HEAD
-variable "location" {
+ 
+/*variable "location" {
   description = "Azure region"
   type        = string
   default     = "eastus"
@@ -36,8 +36,14 @@ variable "admin_password" {
   default     = "Password1234!"
   sensitive   = true
 
-}
-=======
+}*/
+
+
+
+
+
+
+
 variable "location" {
   description = "Azure region"
   type        = string
@@ -54,13 +60,13 @@ variable "linux_vm_size" {
     
   description = "Size of the Linux VM"
   type        = string
-  default     = "Standard_B1s"
+  default     = "Standard_D1s_v3"
 }
 
 variable "windows_vm_size" {
   description = "Size of the Windows VM"
   type        = string
-  default     = "Standard_B1s"
+  default     = "Standard_D1s_v3"
 }
 
 variable "admin_username" {
@@ -75,4 +81,4 @@ variable "admin_password" {
   default     = "Password1234!"
   sensitive   = true
 }
->>>>>>> 0822773 (first commit)
+
