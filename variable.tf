@@ -47,7 +47,8 @@ variable "admin_password" {
 variable "location" {
   description = "Azure region"
   type        = string
-  default     = "eastus"
+
+  default     = "centralus"
 }
 
 variable "resource_group_name" {
@@ -60,13 +61,13 @@ variable "linux_vm_size" {
     
   description = "Size of the Linux VM"
   type        = string
-  default     = "Standard_D1s_v3"
+  default     = "Standard_B2s"
 }
 
 variable "windows_vm_size" {
   description = "Size of the Windows VM"
   type        = string
-  default     = "Standard_D1s_v3"
+  default     = "Standard_B2s"
 }
 
 variable "admin_username" {
