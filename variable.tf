@@ -61,13 +61,13 @@ variable "linux_vm_size" {
     
   description = "Size of the Linux VM"
   type        = string
-  default     = "Standard_B2s"
+  default     = "Standard_D2s_v3"
 }
 
 variable "windows_vm_size" {
   description = "Size of the Windows VM"
   type        = string
-  default     = "Standard_B2s"
+  default     = "Standard_D2s_v3"
 }
 
 variable "admin_username" {
