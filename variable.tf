@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+/*<<<<<<< HEAD
 variable "location" {
   description = "Azure region"
   type        = string
@@ -37,7 +37,7 @@ variable "admin_password" {
   sensitive   = true
 
 }
-=======
+=======*/
 variable "location" {
   description = "Azure region"
   type        = string
@@ -75,4 +75,4 @@ variable "admin_password" {
   default     = "Password1234!"
   sensitive   = true
 }
->>>>>>> 0822773 (first commit)
+
